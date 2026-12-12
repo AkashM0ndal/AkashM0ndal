@@ -5,9 +5,9 @@
 
 
 --> 
-- I'm Akash Mondal, an AI/ML Engineer in India. ✌️
+- I'm Akash Mondal, an **AI/ML Engineer** in India. ✌️
 
-- I planning, Designing and Building  AI, RAG, NLP Projects. 🙌
+- I planning, Designing and Building  *AI*, *RAG*, *NLP* Projects. 🙌
 
 - If any idea pops on my head, chances are I'll build it and deploy. 🦉
 
