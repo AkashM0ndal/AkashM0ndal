@@ -11,7 +11,7 @@
 
 - If any idea pops on my head, chances are I'll build it and deploy. 🦉
 
-- My main tech stack is Python, PyTorch, NLP. 👾
+- My main tech stack is Python, PyTorch, Natural Language Processing(NLP). 👾
 
 - I've got a bunch of pinned projects, but my favourite is the **Domain Specific Q&A Engine**
 
